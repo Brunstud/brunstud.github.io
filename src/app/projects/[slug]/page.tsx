@@ -4,7 +4,7 @@ import { readNote } from "@/lib/content";
 import { Detail } from "@/components/detail";
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return projects.map(({ slug }) => ({ slug }));
+  return projects.filter((w) => !w.externalUrl).map(({ slug }) => ({ slug }));
 }
 export async function generateMetadata({
   params,

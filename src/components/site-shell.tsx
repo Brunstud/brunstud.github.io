@@ -67,6 +67,8 @@ export function ContactLinks() {
           </span>
         ),
       )}
+      {site.scholar && <a href={site.scholar}>Google Scholar ↗</a>}
+      {site.itch && <a href={site.itch}>itch.io ↗</a>}
       <Link href="/cv">CV / Resume ↗</Link>
     </div>
   );

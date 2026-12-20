@@ -9,10 +9,11 @@ export const site = {
   github: "https://github.com/Brunstud",
   linkedin: "https://www.linkedin.com/in/shicheng-hu-78737342b/",
   itch: "https://brunstud.itch.io/",
+  scholar: "https://scholar.google.com/citations?user=_M4rf3gAAAAJ&hl=en",
   biography: [
     "I’m a Master of Computer Science student at the University of Illinois Urbana-Champaign, with an expected graduation in May 2028. I received my B.E. in Computer Science and Technology from Tongji University in July 2026.",
     "My interests lie in agentic AI, human behavior simulation, and the collective behavior of multi-agent systems. I’m particularly interested in building interactive intelligent systems and understanding when language-model agents can reliably represent people and complex environments. My research also explores trustworthy and controllable LLMs, including audits of model unlearning.",
-    "Previously, I was a System AI Engineer Intern at NIO, working on autonomous-driving AI systems, path planning, and automated model testing.",
+    "Previously, I was a System AI Engineer Intern at NIO, working on autonomous-driving AI systems, path planning, and automated model testing. At UIUC, I have also been building gameplay and character systems for VR games in Unity.",
   ],
 };
 export type Work = {
@@ -36,7 +37,7 @@ export const research: Work[] = [
       "On the Recoverability of Private Information Unlearning in Large Language Models",
     period: "2025–2026",
     metadata:
-      "arXiv preprint · Research with Prof. Yongyi Mao, University of Ottawa",
+      "Shicheng Hu, Runzhi Tian, Ziqiao Wang, Yongyi Mao · arXiv preprint (arXiv:2608.29943) · University of Ottawa",
     summary:
       "A white-box audit of LLM unlearning, using a synthetic private-information dataset and RIG decoding to evaluate whether supposedly forgotten information remains recoverable.",
     externalUrl: "https://brunstud.github.io/fpi-unlearning/",
@@ -45,6 +46,8 @@ export const research: Work[] = [
         label: "Project website",
         href: "https://brunstud.github.io/fpi-unlearning/",
       },
+      { label: "arXiv", href: "https://arxiv.org/abs/2608.29943" },
+      { label: "Code", href: "https://github.com/rzTian/LLM-Unlearning-Recovery" },
     ],
   },
   {
@@ -66,8 +69,8 @@ export const research: Work[] = [
     slug: "aerospace-paradigms",
     thumbnail: media["aerospace-thumb"],
     title: "Future Scientific Paradigms in Aerospace Systems",
-    period: "2024",
-    metadata: "National Science Report · Published perspective · Third author",
+    period: "2025",
+    metadata: "National Science Review · Published perspective · Third author",
     summary:
       "An interdisciplinary perspective on scientific paradigms, data-driven aerospace systems, smart materials, and future aerospace technologies.",
     externalUrl: "https://doi.org/10.1093/nsr/nwaf122",
@@ -91,6 +94,17 @@ export const projects: Work[] = [
       { ...media["innbook-play"], after: "From writing a story to inhabiting one" },
       { ...media["innbook-tree"], after: "Keeping the author in control" },
     ],
+  },
+  {
+    slug: "vr-games",
+    title: "VR Games: FarmSide, Space Defense, AION",
+    period: "2026",
+    metadata: "Team VR projects · Unity / C# · CS 417, UIUC",
+    summary:
+      "Three VR games built in team projects. I developed the companion character’s routines, reactions, and state-driven dialogue in FarmSide, the mining and upgrade economy in Space Defense, and the Principal’s Office puzzles in the escape room AION.",
+    topics: "Unity / C# / XR interaction / NPC behavior / Gameplay systems",
+    externalUrl: "https://brunstud.itch.io/",
+    links: [{ label: "Play on itch.io", href: "https://brunstud.itch.io/" }],
   },
   {
     slug: "fluid-simulation",

@@ -19,7 +19,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...research
       .filter((w) => !w.externalUrl)
       .map((w) => `/research/${w.slug}`),
-    ...projects.map((w) => `/projects/${w.slug}`),
+    ...projects
+      .filter((w) => !w.externalUrl)
+      .map((w) => `/projects/${w.slug}`),
     ...poems.map((p) => `/poetry/${p.slug}`),
   ];
 
