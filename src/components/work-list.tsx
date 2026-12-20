@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Work } from "@/content/site";
+import { DocumentIcon, WorkLinkIcon } from "./link-icons";
 export function WorkList({
   items,
   kind,
@@ -29,13 +30,17 @@ export function WorkList({
             <div className="work-links">
               {!item.externalUrl && (
                 <Link href={`/${kind}/${item.slug}`}>
-                  {kind === "research" ? "Research notes" : "Project details"}{" "}
-                  <span aria-hidden="true">↗</span>
+                  <DocumentIcon />
+                  <span>
+                    {kind === "research" ? "Research notes" : "Project details"}{" "}
+                    <span aria-hidden="true">↗</span>
+                  </span>
                 </Link>
               )}
               {item.links?.map((link) => (
                 <a key={link.href} href={link.href}>
-                  {link.label} ↗
+                  <WorkLinkIcon label={link.label} />
+                  <span>{link.label} ↗</span>
                 </a>
               ))}
             </div>

@@ -282,5 +282,12 @@
     "alt": "Three-color experiment pipeline: four agents interact, followed by baseline trajectories, alignment, continuation, evaluation and computational analysis.",
     "caption": "Three-color experiment: from observed trajectories and state alignment to future behavior evaluation.",
     "full": "/images/research/tricolor_exp.png"
+  },
+  "vr-games-thumb": {
+    "src": "/media/vr-games-thumb.jpg",
+    "width": 1248,
+    "height": 832,
+    "alt": "Editorial triptych illustration representing three VR games: FarmSide, Space Defense, and AION",
+    "caption": "VR Games: FarmSide, Space Defense, and AION."
   }
 }

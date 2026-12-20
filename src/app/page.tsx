@@ -1,6 +1,7 @@
 import Link from "next/link";
 import media from "@/content/media.json";
 import { ContactLinks } from "@/components/site-shell";
+import { CompassIcon, FeatherIcon } from "@/components/link-icons";
 import { WorkList } from "@/components/work-list";
 import { site, research, projects } from "@/content/site";
 import { PersonalParagraph } from "@/components/personal";
@@ -44,9 +45,15 @@ export default function Home() {
         <h2>A little more about me</h2>
         <PersonalParagraph />
         <div className="contact-links">
-          <Link href="/about">Life Beyond Research ↗</Link>
+          <Link href="/about">
+            <CompassIcon />
+            <span>Life Beyond Research ↗</span>
+          </Link>
           <Link href="/poetry">
-            Poetry / <span lang="zh-Hans">诗稿</span> ↗
+            <FeatherIcon />
+            <span>
+              Poetry / <span lang="zh-Hans">诗稿</span> ↗
+            </span>
           </Link>
         </div>
       </section>

@@ -173,6 +173,16 @@ p {
   font-size: 13px;
   margin-top: 23px;
 }
+.contact-links a,
+.work-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.link-icon {
+  flex-shrink: 0;
+  opacity: 0.78;
+}
 .missing-link {
   color: var(--muted);
 }

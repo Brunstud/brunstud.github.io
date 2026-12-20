@@ -97,6 +97,7 @@ export const projects: Work[] = [
   },
   {
     slug: "vr-games",
+    thumbnail: media["vr-games-thumb"],
     title: "VR Games: FarmSide, Space Defense, AION",
     period: "2026",
     metadata: "Team VR projects · Unity / C# · CS 417, UIUC",

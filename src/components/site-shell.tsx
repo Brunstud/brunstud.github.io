@@ -2,6 +2,14 @@ import Link from "next/link";
 import { site } from "@/content/site";
 import { BrandMark } from "./brand-mark";
 import { DailyRhythm } from "./daily-rhythm";
+import {
+  DocumentIcon,
+  GamepadIcon,
+  GitHubIcon,
+  LinkedInIcon,
+  MailIcon,
+  ScholarIcon,
+} from "./link-icons";
 export function Waterline() {
   return (
     <svg
@@ -54,11 +62,15 @@ export function Footer() {
 export function ContactLinks() {
   return (
     <div className="contact-links">
-      <a href={`mailto:${site.email}`}>Email ↗</a>
+      <a href={`mailto:${site.email}`}>
+        <MailIcon />
+        <span>Email ↗</span>
+      </a>
       {(["github", "linkedin"] as const).map((key) =>
         site[key] ? (
           <a key={key} href={site[key]}>
-            {key === "github" ? "GitHub" : "LinkedIn"} ↗
+            {key === "github" ? <GitHubIcon /> : <LinkedInIcon />}
+            <span>{key === "github" ? "GitHub" : "LinkedIn"} ↗</span>
           </a>
         ) : (
           <span className="missing-link" key={key}>
@@ -67,9 +79,22 @@ export function ContactLinks() {
           </span>
         ),
       )}
-      {site.scholar && <a href={site.scholar}>Google Scholar ↗</a>}
-      {site.itch && <a href={site.itch}>itch.io ↗</a>}
-      <Link href="/cv">CV / Resume ↗</Link>
+      {site.scholar && (
+        <a href={site.scholar}>
+          <ScholarIcon />
+          <span>Google Scholar ↗</span>
+        </a>
+      )}
+      {site.itch && (
+        <a href={site.itch}>
+          <GamepadIcon />
+          <span>itch.io ↗</span>
+        </a>
+      )}
+      <Link href="/cv">
+        <DocumentIcon />
+        <span>CV / Resume ↗</span>
+      </Link>
     </div>
   );
 }
